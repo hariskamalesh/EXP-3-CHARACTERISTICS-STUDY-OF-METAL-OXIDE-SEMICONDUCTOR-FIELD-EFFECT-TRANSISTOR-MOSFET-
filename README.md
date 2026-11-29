@@ -74,8 +74,7 @@ S. No.	VDS (V)	VGS (V)	ID (mA)
 8			
 Repeat the observation for different constant values of VGS.
 Simulation Results
-<img width="1264" height="848" alt="image" src="https://github.com/user-attachments/assets/93a98a15-f8a2-48cf-9435-ca427f839f24" />
-
+<img width="1200" height="896" alt="Gemini_Generated_Image_yc6elyc6elyc6ely" src="https://github.com/user-attachments/assets/c3b185f5-ffb0-4afc-929f-0d6e127a7664" />
 
  ID vs. VDS for different values of VGS.
 
